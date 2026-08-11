@@ -1,4 +1,7 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/DmytroZelenyi/qrcode/main/public/image.png" alt="Project preview" width="600">
+</p>
 
 ## Getting Started
 
